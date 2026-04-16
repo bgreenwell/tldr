@@ -1,0 +1,20 @@
+# Build artifacts
+/target
+Cargo.lock
+
+# Environment and Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
